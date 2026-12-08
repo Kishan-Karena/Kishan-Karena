@@ -1,0 +1,114 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="genBg" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#071b3b" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <radialGradient id="genOrb1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="genOrb2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="pillGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04" />
+    </linearGradient>
+
+    <linearGradient id="pillBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.35" />
+    </linearGradient>
+
+    <filter id="genBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="30" />
+    </filter>
+  </defs>
+
+  <rect width="900" height="230" rx="20" fill="url(#genBg)" />
+
+  <g filter="url(#genBlur)">
+    <circle cx="280" cy="115" r="145" fill="url(#genOrb1)">
+      <animate attributeName="cx" values="240;460;240" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="640" cy="115" r="145" fill="url(#genOrb2)">
+      <animate attributeName="cx" values="680;440;680" dur="11s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <rect x="18" y="14" width="864" height="202" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.2" />
+
+  <text x="450" y="42" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">
+    🤖  GENERATIVE AI, DATA SCIENCE &amp; SPECIALIZED TOOLING
+  </text>
+
+  
+  <g transform="translate(38, 60)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🦜 LangChain</text>
+  </g>
+
+  <g transform="translate(248, 60)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🕸️ LangGraph</text>
+  </g>
+
+  <g transform="translate(458, 60)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">📚 RAG Pipelines</text>
+  </g>
+
+  <g transform="translate(668, 60)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">✨ Claude Code</text>
+  </g>
+
+  
+  <g transform="translate(38, 112)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🎈 Streamlit</text>
+  </g>
+
+  <g transform="translate(248, 112)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🤖 Machine Learning</text>
+  </g>
+
+  <g transform="translate(458, 112)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🧬 Deep Learning</text>
+  </g>
+
+  <g transform="translate(668, 112)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">💬 NLP &amp; LLMs</text>
+  </g>
+
+  
+  <g transform="translate(38, 164)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🔢 NumPy</text>
+  </g>
+
+  <g transform="translate(248, 164)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🐼 Pandas</text>
+  </g>
+
+  <g transform="translate(458, 164)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🧹 Data Cleaning &amp; EDA</text>
+  </g>
+
+  <g transform="translate(668, 164)">
+    <rect width="196" height="40" rx="20" fill="url(#pillGlass)" stroke="url(#pillBorder)" stroke-width="1.2" />
+    <text x="98" y="25" text-anchor="middle" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="600">🔮 ChromaDB / Ollama</text>
+  </g>
+</svg>

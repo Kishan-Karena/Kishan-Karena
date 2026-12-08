@@ -1,0 +1,176 @@
+<svg width="900" height="545" viewBox="0 0 900 545" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="projBg" x1="0" y1="0" x2="900" y2="545" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#061733" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <radialGradient id="projOrb1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="projOrb2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="projOrb3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="rowGlass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.09" />
+    </linearGradient>
+
+    <linearGradient id="outerProjBorder" x1="0" y1="0" x2="900" y2="545" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.55" />
+    </linearGradient>
+
+    <filter id="projBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="38" />
+    </filter>
+  </defs>
+
+  <rect width="900" height="545" rx="22" fill="url(#projBg)" />
+
+  <g filter="url(#projBlur)">
+    <circle cx="220" cy="140" r="170" fill="url(#projOrb1)">
+      <animate attributeName="cx" values="180;340;180" dur="12s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="130;210;130" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="680" cy="390" r="190" fill="url(#projOrb2)">
+      <animate attributeName="cx" values="710;540;710" dur="14s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="400;300;400" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="460" cy="270" r="150" fill="url(#projOrb3)">
+      <animate attributeName="cx" values="490;370;490" dur="11s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <rect x="18" y="16" width="864" height="513" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="url(#outerProjBorder)" stroke-width="1.4" />
+
+  <rect x="34" y="30" width="832" height="36" rx="10" fill="#0ea5e9" fill-opacity="0.16" stroke="#7dd3fc" stroke-opacity="0.35" />
+  <text x="52" y="53" fill="#7dd3fc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">🔬 PROJECT</text>
+  <text x="275" y="53" fill="#7dd3fc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">💡 OVERVIEW</text>
+  <text x="625" y="53" fill="#7dd3fc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">🧩 KEY STACK</text>
+  <text x="822" y="53" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8">📦 LINK</text>
+
+  
+  <g transform="translate(34, 76)">
+    <rect width="832" height="48" rx="11" fill="url(#rowGlass)" stroke="#7dd3fc" stroke-opacity="0.25" />
+    <text x="16" y="29" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="700">🤖 Offline RAG AI Assistant</text>
+    <text x="241" y="23" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Multi-PDF ingestion, semantic chunking, ChromaDB</text>
+    <text x="241" y="39" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">vector search &amp; self-correcting verification.</text>
+    <rect x="582" y="13" width="166" height="22" rx="6" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="665" y="28" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">LangChain • Ollama</text>
+    <a href="https://github.com/kishan-karena" target="_blank">
+      <rect x="760" y="12" width="58" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-opacity="0.6" />
+      <text x="789" y="28" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600">Repo ↗</text>
+    </a>
+  </g>
+
+  
+  <g transform="translate(34, 132)">
+    <rect width="832" height="48" rx="11" fill="url(#rowGlass)" stroke="#7dd3fc" stroke-opacity="0.25" />
+    <text x="16" y="29" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="700">🗄️ Text-to-SQL AI Agent</text>
+    <text x="241" y="23" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Natural language DB querying with ambiguity</text>
+    <text x="241" y="39" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">detection, clarification prompts &amp; SQL execution.</text>
+    <rect x="582" y="13" width="166" height="22" rx="6" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="665" y="28" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">LangGraph • SQLite</text>
+    <a href="https://github.com/kishan-karena" target="_blank">
+      <rect x="760" y="12" width="58" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-opacity="0.6" />
+      <text x="789" y="28" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600">Repo ↗</text>
+    </a>
+  </g>
+
+  
+  <g transform="translate(34, 188)">
+    <rect width="832" height="48" rx="11" fill="url(#rowGlass)" stroke="#7dd3fc" stroke-opacity="0.25" />
+    <text x="16" y="29" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="700">🏭 Casting Defect Detection</text>
+    <text x="241" y="23" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Real-time defect detection &amp; counting across</text>
+    <text x="241" y="39" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">images, videos &amp; live camera feeds.</text>
+    <rect x="582" y="13" width="166" height="22" rx="6" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="665" y="28" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">YOLOv8 • OpenCV</text>
+    <a href="https://github.com/kishan-karena" target="_blank">
+      <rect x="760" y="12" width="58" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-opacity="0.6" />
+      <text x="789" y="28" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600">Repo ↗</text>
+    </a>
+  </g>
+
+  
+  <g transform="translate(34, 244)">
+    <rect width="832" height="48" rx="11" fill="url(#rowGlass)" stroke="#7dd3fc" stroke-opacity="0.25" />
+    <text x="16" y="29" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="700">🎙️ Speech Emotion Recog.</text>
+    <text x="241" y="23" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Real-time mic emotion classification using</text>
+    <text x="241" y="39" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">MFCC features, 1D CNN &amp; Streamlit dashboard.</text>
+    <rect x="582" y="13" width="166" height="22" rx="6" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="665" y="28" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">TF • Librosa</text>
+    <a href="https://github.com/kishan-karena" target="_blank">
+      <rect x="760" y="12" width="58" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-opacity="0.6" />
+      <text x="789" y="28" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600">Repo ↗</text>
+    </a>
+  </g>
+
+  
+  <g transform="translate(34, 300)">
+    <rect width="832" height="48" rx="11" fill="url(#rowGlass)" stroke="#7dd3fc" stroke-opacity="0.25" />
+    <text x="16" y="29" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="700">📈 Stock Price Prediction</text>
+    <text x="241" y="23" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Historical trend visualization &amp; multi-step</text>
+    <text x="241" y="39" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">future price forecasting from uploaded CSVs.</text>
+    <rect x="582" y="13" width="166" height="22" rx="6" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="665" y="28" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">TensorFlow • LSTM</text>
+    <a href="https://github.com/kishan-karena" target="_blank">
+      <rect x="760" y="12" width="58" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-opacity="0.6" />
+      <text x="789" y="28" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600">Repo ↗</text>
+    </a>
+  </g>
+
+  
+  <g transform="translate(34, 356)">
+    <rect width="832" height="48" rx="11" fill="url(#rowGlass)" stroke="#7dd3fc" stroke-opacity="0.25" />
+    <text x="16" y="29" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="700">🎬 Movie Recommender</text>
+    <text x="241" y="23" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Content-similarity recommender with TMDb</text>
+    <text x="241" y="39" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">posters, ratings &amp; a 2x5 Streamlit UI.</text>
+    <rect x="582" y="13" width="166" height="22" rx="6" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="665" y="28" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">Sklearn • Pandas</text>
+    <a href="https://github.com/kishan-karena" target="_blank">
+      <rect x="760" y="12" width="58" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-opacity="0.6" />
+      <text x="789" y="28" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600">Repo ↗</text>
+    </a>
+  </g>
+
+  
+  <g transform="translate(34, 412)">
+    <rect width="832" height="48" rx="11" fill="url(#rowGlass)" stroke="#7dd3fc" stroke-opacity="0.25" />
+    <text x="16" y="29" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="700">📄 Resume Screening NLP</text>
+    <text x="241" y="23" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">NLP pipeline with TF-IDF vectorization &amp;</text>
+    <text x="241" y="39" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">comparative ML classifiers for job roles.</text>
+    <rect x="582" y="13" width="166" height="22" rx="6" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="665" y="28" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">Sklearn • TF-IDF</text>
+    <a href="https://github.com/kishan-karena" target="_blank">
+      <rect x="760" y="12" width="58" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-opacity="0.6" />
+      <text x="789" y="28" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600">Repo ↗</text>
+    </a>
+  </g>
+
+  
+  <g transform="translate(34, 468)">
+    <rect width="832" height="48" rx="11" fill="url(#rowGlass)" stroke="#7dd3fc" stroke-opacity="0.25" />
+    <text x="16" y="29" fill="#f0f9ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" font-weight="700">🩺 Skin Type Classifier</text>
+    <text x="241" y="23" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Transfer learning web app classifying oily,</text>
+    <text x="241" y="39" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">dry &amp; normal skin images.</text>
+    <rect x="582" y="13" width="166" height="22" rx="6" fill="#0284c7" fill-opacity="0.25" stroke="#38bdf8" stroke-opacity="0.4" />
+    <text x="665" y="28" text-anchor="middle" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">MobileNetV2 • Django</text>
+    <a href="https://github.com/kishan-karena" target="_blank">
+      <rect x="760" y="12" width="58" height="24" rx="12" fill="#0ea5e9" fill-opacity="0.25" stroke="#7dd3fc" stroke-opacity="0.6" />
+      <text x="789" y="28" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11.5" font-weight="600">Repo ↗</text>
+    </a>
+  </g>
+</svg>

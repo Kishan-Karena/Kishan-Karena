@@ -1,0 +1,64 @@
+<svg width="900" height="235" viewBox="0 0 900 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgAbout" x1="0" y1="0" x2="900" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#061733" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+
+    <radialGradient id="aboutOrb1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="aboutOrb2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="aboutGlass" x1="28" y1="20" x2="872" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.05" />
+    </linearGradient>
+
+    <linearGradient id="aboutBorder" x1="28" y1="20" x2="872" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.35" />
+    </linearGradient>
+
+    <filter id="aboutBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="30" />
+    </filter>
+  </defs>
+
+  <rect width="900" height="235" rx="20" fill="url(#bgAbout)" />
+
+  <g filter="url(#aboutBlur)">
+    <circle cx="150" cy="120" r="120" fill="url(#aboutOrb1)">
+      <animate attributeName="cx" values="140;240;140" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="760" cy="110" r="130" fill="url(#aboutOrb2)">
+      <animate attributeName="cx" values="770;660;770" dur="12s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <rect x="28" y="20" width="844" height="195" rx="18" fill="url(#aboutGlass)" stroke="url(#aboutBorder)" stroke-width="1.4" />
+
+  <text x="56" y="56" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="19" font-weight="700" letter-spacing="0.5">
+    🧠 ABOUT ME — SYSTEM OVERVIEW
+  </text>
+  <line x1="56" y1="68" x2="844" y2="68" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1" />
+
+  <text x="58" y="98" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14.5">
+    🔭  Building <tspan fill="#7dd3fc" font-weight="600">Agentic AI &amp; RAG workflows</tspan> using LangChain, LangGraph, and local/open-weights LLMs.
+  </text>
+  <text x="58" y="128" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14.5">
+    💻  Experienced in <tspan fill="#7dd3fc" font-weight="600">Computer Vision, NLP, and Deep Learning</tspan> model training, optimization, and deployment.
+  </text>
+  <text x="58" y="158" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14.5">
+    🚀  Turning ML models into interactive web applications with <tspan fill="#7dd3fc" font-weight="600">FastAPI</tspan> and <tspan fill="#7dd3fc" font-weight="600">Streamlit</tspan>.
+  </text>
+  <text x="58" y="188" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14.5">
+    ⚡  Exploring developer tooling, <tspan fill="#7dd3fc" font-weight="600">Claude Code</tspan>, and scalable AI backends.
+  </text>
+</svg>

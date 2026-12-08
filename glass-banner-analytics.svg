@@ -1,0 +1,27 @@
+<svg width="900" height="76" viewBox="0 0 900 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgBar3" x1="0" y1="0" x2="900" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#082042" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <radialGradient id="pulse3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+    </radialGradient>
+    <filter id="barBlur3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20" />
+    </filter>
+  </defs>
+
+  <rect width="900" height="76" rx="16" fill="url(#bgBar3)" />
+  <g filter="url(#barBlur3)">
+    <ellipse cx="450" cy="38" rx="220" ry="28" fill="url(#pulse3)">
+      <animate attributeName="rx" values="320;180;320" dur="6s" repeatCount="indefinite" />
+    </ellipse>
+  </g>
+  <rect x="12" y="10" width="876" height="56" rx="13" fill="#ffffff" fill-opacity="0.08" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2" />
+  <text x="450" y="44" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" letter-spacing="1.2">
+    📊  GITHUB ANALYTICS &amp; ACTIVITY
+  </text>
+</svg>
